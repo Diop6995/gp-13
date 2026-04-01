@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Thick Diop | Développeur Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+  <!-- Flèche retour en haut -->
+  <div id="scrollTopBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+  <div class="stars"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="#">MMD</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- home -->
+  <header>
+    <div class="logo">AAS</div>
+    <div class="menu">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+
+
+    <div class="hero-text">
+      <h2>Bonjour, je suis</h2>
+      <h1>Mouhamadou Moustapha Diop</h1>
+      <h3>Étudiant en Développement Web & Mobile</h3>
+      <p>Développeur web en devenir, animé par la passion du code et l’envie constante d’apprendre, je transforme les
+        idées en expériences digitales innovantes.</p>
+
+      <div class="buttons">
+        <a href="#contact" class="btn-primary">
+          <i class="fa-solid fa-envelope"></i> Me contacter
+        </a>
+
+        <a href="#contact" class="btn-outline">
+          <i class="fa-solid fa-envelope"></i> Me contacter
+        </a>
+      </div>
+
+      <div class="socials">
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-github"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="WhatsApp Image 2026-03-13 at 00.49.40 (1).jpeg" alt="Profil">
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="container my-5">
+    <div class="row align-items-center">
+      <div class="col-md-6  hero-image">
+        <img src="WhatsApp Image 2026-03-13 at 00.49.40.jpeg" alt="Profil">
+      </div>
+      <div class="col-md-6">
+        <h2 class="fw-bold">À propos de moi</h2>
+        <p>
+          Je m’appelle Mouhamadou Moustapha Diop, étudiant en Licence 1 en développement web. Passionné par la technologie et la création digitale, je me forme à la conception et au développement de sites web modernes. J’acquiers progressivement des compétences en HTML, CSS et JavaScript afin de concevoir des interfaces web fonctionnelles, responsives et faciles à utiliser. Motivé, curieux et déterminé, je travaille régulièrement sur des projets pratiques pour améliorer mes compétences et développer des solutions web utiles.
+          Expérience en e-commerce, intégration WhatsApp, et déploiement GitHub.
+        </p>
+        <ul>
+          <li>✔ Création de sites e-commerce</li>
+          <li>✔ Intégration WhatsApp</li>
+          <li>✔ Responsive Design</li>
+          <li>✔ WordPress</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS PREMIUM -->
+  <section id="skills" class="py-5 bg-black text-white">
+    <div class="container">
+      <h2 class="text-center text-warning mb-5">Compétences Techniques</h2>
+
+      <div class="row">
+
+        <!-- FRONTEND -->
+        <div class="col-md-6">
+          <h4 class="mb-4 text-warning">Frontend</h4>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-html5 text-warning"></i> HTML</span>
+              <span class="counter" data-target="95">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-warning" data-width="95"></div>
+            </div>
+          </div>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-css3-alt text-info"></i> CSS / Bootstrap</span>
+              <span class="counter" data-target="90">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-info" data-width="90"></div>
+            </div>
+          </div>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-js text-success"></i> JavaScript</span>
+              <span class="counter" data-target="70">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-success" data-width="85"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CMS & TOOLS -->
+        <div class="col-md-6">
+          <h4 class="mb-4 text-warning">CMS & Outils</h4>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-wordpress text-primary"></i> WordPress</span>
+              <span class="counter" data-target="80">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-primary" data-width="80"></div>
+            </div>
+          </div>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-github text-light"></i> GitHub</span>
+              <span class="counter" data-target="85">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-light" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fas fa-database text-danger"></i> MySQL</span>
+              <span class="counter" data-target="10">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-danger" data-width="75"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projects" class="py-5 bg-dark text-white">
+    <div class="container">
+      <div class="projects-header">
+        <h2 class="text-warning mb-4">Mes Projets</h2>
+        <p class="text-white-50 mb-5">Découvrez quelques-unes de mes réalisations récentes</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Projet 1 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="project-card-modern">
+            <div class="project-image">
+              <img src="istockphoto-1469720316-1024x1024.jpg" alt="Projet E-Commerce">
+            </div>
+            <div class="project-content">
+              <h3>Site E-Commerce</h3>
+              <p>Site e-commerce de vente de Légume moderne et responsive permettant de parcourir des produits, les ajouter au panier et effectuer des achats en ligne avec une interface fluide et des interactions dynamiques. 🛒💻</p>
+              <div class="project-tech">
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://diop6995.github.io/Projet-legume/" target="_blank" class="btn btn-outline-warning btn-sm">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projet 2 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="project-card-modern">
+            <div class="project-image">
+              <img src="istockphoto-2206124236-612x612.jpg" alt="Projet Portfolio">
+            </div>
+            <div class="project-content">
+              <h3>Site de reservation Hotel </h3>
+              <p>Site web de Réservation d’hôtel moderne et responsive permettant de rechercher des chambres, consulter les disponibilités et effectuer des réservations en ligne avec une interface fluide et des animations interactives.</p>
+              <div class="project-tech">
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Bootstrap</span>
+                <span class="tech-badge">Sass</span>
+              </div>
+              <div class="project-links">
+                <a href="https://diop6995.github.io/Projet-reservation/" target="_blank" class="btn btn-outline-warning btn-sm">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projet 3 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="project-card-modern">
+            <div class="project-image">
+              <img src="pexels-anntarazevich-5598290.jpg" alt="Projet Mobile">
+            </div>
+            <div class="project-content">
+              <h3>Site de creation de CV</h3>
+              <p>Un site de création de CV est une plateforme en ligne qui permet aux utilisateurs de concevoir facilement leur curriculum vitae sans avoir besoin de compétences avancées en design ou en informatique. Il propose généralement des modèles professionnels, personnalisables selon le profil de l’utilisateur (étudiant, développeur, commercial, etc.) et générer automatiquement un CV bien structuré.💻.</p>
+              <div class="project-tech">
+                <span class="tech-badge">React Native</span>
+                <span class="tech-badge">Firebase</span>
+                <span class="tech-badge">Redux</span>
+              </div>
+              <div class="project-links">
+                <a href="https://diop6995.github.io/mouv_12/" target="_blank" class="btn btn-outline-warning btn-sm">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lien vers tous les projets -->
+      <div class="text-center mt-5">
+        <div class="projects-cta">
+          <h3 class="text-white mb-3">Plus de projets</h3>
+          <p class="text-white-50 mb-4">Découvrez tous mes projets sur mon GitHub</p>
+          <a href="https://github.com/Diop6995" target="_blank" class="btn btn-warning btn-lg">
+            <i class="fab fa-github me-2"></i> Voir tous mes projets
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-5 bg-dark text-white">
+    <div class="container">
+      <div class="service-header">
+        <h2 class="text-warning mb-4">Mes Services</h2>
+        <p class="text-white-50 mb-5">Des solutions web sur mesure pour transformer vos idées en réalité</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Service 1 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="service-content">
+              <h3>Développement Web</h3>
+              <p>Création de sites web modernes, responsives et performants avec les dernières technologies.</p>
+              <ul class="service-features">
+                <li><i class="fas fa-check text-warning"></i> Sites vitrine</li>
+                <li><i class="fas fa-check text-warning"></i> Applications web</li>
+                <li><i class="fas fa-check text-warning"></i> E-commerce</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="service-content">
+              <h3>Développement Mobile</h3>
+              <p>Applications mobiles natives et hybrides pour iOS et Android avec une expérience utilisateur optimale.</p>
+              <ul class="service-features">
+                <li><i class="fas fa-check text-warning"></i> Applications natives</li>
+                <li><i class="fas fa-check text-warning"></i> PWA</li>
+                <li><i class="fas fa-check text-warning"></i> Interface intuitive</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-palette"></i>
+            </div>
+            <div class="service-content">
+              <h3>Design & UX/UI</h3>
+              <p>Design d'interfaces attractives et expérience utilisateur fluide pour des applications mémorables.</p>
+              <ul class="service-features">
+                <li><i class="fas fa-check text-warning"></i> Maquettage</li>
+                <li><i class="fas fa-check text-warning"></i> Prototypage</li>
+                <li><i class="fas fa-check text-warning"></i> Design responsive</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <div class="service-content">
+              <h3>Maintenance & Support</h3>
+              <p>Accompagnement continu pour garantir la performance et la sécurité de vos applications.</p>
+              <ul class="service-features">
+                <li><i class="fas fa-check text-warning"></i> Mises à jour</li>
+                <li><i class="fas fa-check text-warning"></i> Optimisation</li>
+                <li><i class="fas fa-check text-warning"></i> Support technique</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-search"></i>
+            </div>
+            <div class="service-content">
+              <h3>SEO & Optimisation</h3>
+              <p>Amélioration de la visibilité sur les moteurs de recherche et optimisation des performances.</p>
+              <ul class="service-features">
+                <li><i class="fas fa-check text-warning"></i> Référencement naturel</li>
+                <li><i class="fas fa-check text-warning"></i> Optimisation vitesse</li>
+                <li><i class="fas fa-check text-warning"></i> Analyse des performances</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="service-content">
+              <h3>Formation & Conseil</h3>
+              <p>Partage de connaissances et accompagnement technique pour vos projets web.</p>
+              <ul class="service-features">
+                <li><i class="fas fa-check text-warning"></i> Formations personnalisées</li>
+                <li><i class="fas fa-check text-warning"></i> Audit technique</li>
+                <li><i class="fas fa-check text-warning"></i> Veille technologique</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Call to Action -->
+      <div class="text-center mt-5">
+        <div class="cta-box">
+          <h3 class="text-white mb-3">Prêt à commencer votre projet ?</h3>
+          <p class="text-white-50 mb-4">Discutons ensemble de vos idées et comment les concrétiser</p>
+          <div class="cta-buttons">
+            <a href="#contact" class="btn btn-warning btn-lg me-3">
+              <i class="fas fa-envelope me-2"></i> Me contacter
+            </a>
+            <a href="#skills" class="btn btn-outline-warning btn-lg">
+              <i class="fas fa-tools me-2"></i> Voir mes compétences
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-header">
+        <h2 class="text-warning mb-3">Contactez-moi</h2>
+        <p class="text-white-50 mb-5">N'hésitez pas à me contacter pour discuter de vos projets ou collaborations</p>
+      </div>
+      
+      <div class="row justify-content-center">
+        <!-- Informations de contact -->
+        <div class="col-lg-8 col-md-10">
+          <div class="contact-info">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Adresse</h4>
+                <p>Boudiouck<br>Saint-Louis, Sénégal</p>
+                <a href="https://www.google.com/maps/place/?q=place_id:ChIJrf1wtgBRlQ4RGtt8pE3FOJs" target="_blank" class="btn btn-outline-warning btn-sm">
+                  <i class="fas fa-map-marked-alt"></i> Voir sur la carte
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Email</h4>
+                <p>thickdiop6@gmail.com</p>
+                <a href="mailto:thickdiop6@gmail.com" class="btn btn-outline-warning btn-sm">
+                  <i class="fas fa-paper-plane"></i> Envoyer un email
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Téléphone</h4>
+                <p>+221 78 245 35 13</p>
+                <div class="contact-buttons">
+                  <a href="https://wa.me/221782453513" target="_blank" class="btn btn-success btn-sm me-2">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                  </a>
+                  <a href="tel:+221782453513" class="btn btn-outline-warning btn-sm">
+                    <i class="fas fa-phone"></i> Appeler
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="contact-details">
+                <h4>GitHub</h4>
+                <p>@diop6995</p>
+                <a href="https://github.com/diop6995" target="_blank" class="btn btn-outline-warning btn-sm">
+                  <i class="fab fa-github"></i> Voir mon profil
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Disponibilité</h4>
+                <p>• Lundi - Vendredi: 9h-18h<br>• Samedi: 10h-16h<br>• Dimanche: Sur rendez-vous</p>
+                <div class="contact-buttons">
+                  <a href="https://calendly.com/votre-lien" target="_blank" class="btn btn-outline-warning btn-sm">
+                    <i class="fas fa-calendar"></i> Prendre rendez-vous
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Réseaux sociaux supplémentaires -->
+            <div class="social-links mt-4">
+              <h5 class="text-warning mb-3">Suivez-moi</h5>
+              <div class="social-icons">
+                <a href="https://linkedin.com/in/moustapha-diop" target="_blank" class="social-icon">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://twitter.com/diop6995" target="_blank" class="social-icon">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://facebook.com/diop6995" target="_blank" class="social-icon">
+                  <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://instagram.com/diop6995" target="_blank" class="social-icon">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <h2 class="footer-logo">Mouhamadou Moustapha Diop</h2>
+      <p class="footer-tagline">Développeur Web • Création d'expériences digitales modernes</p>
+
+      <div class="footer-socials">
+        <a href="https://github.com/diop6995" target="_blank">GitHub</a>
+        <a href="https://wa.me/221782453513">WhatsApp</a>
+        <a href="mailto:thickdiop6@gmail.com">Email</a>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <p class="footer-copy">
+        2026 Mouhamadou Moustapha Diop. Tous droits réservés.
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
